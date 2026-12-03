@@ -1,0 +1,5 @@
+name: sigma
+version: 0.1.0
+author: @spacemany2k38
+description: Summary statistics for a stream of numbers
+type: cli-tool
